@@ -1,8 +1,19 @@
 {
-  "version": "1.8.1",
-  "datum": "20.11.2026",
-  "download": "https://raw.githubusercontent.com/mg-commerce/mg-updates/main/setups/MG_Betriebsmanager_Setup_v1.8.1.exe",
+  "version": "1.8.2",
+  "datum": "27.11.2026",
+  "download": "https://raw.githubusercontent.com/mg-commerce/mg-updates/main/setups/MG_Betriebsmanager_Setup_v1.8.2.exe",
   "verlauf": [
+    {
+      "version": "1.8.2",
+      "datum": "27.11.2026",
+      "download": "https://raw.githubusercontent.com/mg-commerce/mg-updates/main/setups/MG_Betriebsmanager_Setup_v1.8.2.exe",
+      "neu": [
+        "📖 Bedienungsanleitung direkt im Programm: links in der Seitenleiste – mit Inhaltsverzeichnis, PDF und allen weiteren Anleitungen",
+        "🆘 Firmen-Einstellungen › Hilfe, Anleitung & Fernwartung – inkl. Vertrag zur Auftragsverarbeitung (AVV) als PDF",
+        "Neue Kontaktdaten: support@mgcommerce-online.de und mgcommerce-online.de; Freischalt-Code per E-Mail an lizenz@ anfordern",
+        "Behoben: Die Seitenleiste ließ sich manchmal nicht bis ganz nach unten scrollen"
+      ]
+    },
     {
       "version": "1.8.1",
       "datum": "20.11.2026",
