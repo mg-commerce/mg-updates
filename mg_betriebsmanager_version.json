@@ -1,8 +1,19 @@
 {
-  "version": "1.9.1",
+  "version": "1.9.3",
   "datum": "28.11.2026",
-  "download": "https://raw.githubusercontent.com/mg-commerce/mg-updates/main/setups/MG_Betriebsmanager_Setup_v1.9.1.exe",
+  "download": "https://raw.githubusercontent.com/mg-commerce/mg-updates/main/setups/MG_Betriebsmanager_Setup_v1.9.3.exe",
   "verlauf": [
+    {
+      "version": "1.9.3",
+      "datum": "28.11.2026",
+      "download": "https://raw.githubusercontent.com/mg-commerce/mg-updates/main/setups/MG_Betriebsmanager_Setup_v1.9.3.exe",
+      "neu": [
+        "📅 Neu: Fristen & Firmen-Dokumente unter Steuern & Finanzen – Erinnerungen an Umsatzsteuer, Lohn, Vorauszahlungen und Jahreserklärungen, passend zu Kleingewerbe, Kaufmann oder GmbH",
+        "📂 Nachweise wie § 48b-Freistellungsbescheinigung oder Unbedenklichkeitsbescheinigungen mit Ablaufdatum und Erinnerung",
+        "🖼️ Material & Lager: Artikelbild gleich beim Anlegen eines neuen Artikels hochladen – am Handy auch direkt mit der Kamera",
+        "🆘 „Hilfe anfragen“ zuverlässiger: erst „Nachricht erstellen“, dann per WhatsApp oder E-Mail senden – mit Text zum Kopieren"
+      ]
+    },
     {
       "version": "1.9.1",
       "datum": "28.11.2026",
