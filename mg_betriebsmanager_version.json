@@ -1,8 +1,19 @@
 {
-  "version": "1.8.2",
+  "version": "1.9.0",
   "datum": "27.11.2026",
-  "download": "https://raw.githubusercontent.com/mg-commerce/mg-updates/main/setups/MG_Betriebsmanager_Setup_v1.8.2.exe",
+  "download": "https://raw.githubusercontent.com/mg-commerce/mg-updates/main/setups/MG_Betriebsmanager_Setup_v1.9.0.exe",
   "verlauf": [
+    {
+      "version": "1.9.0",
+      "datum": "27.11.2026",
+      "download": "https://raw.githubusercontent.com/mg-commerce/mg-updates/main/setups/MG_Betriebsmanager_Setup_v1.9.0.exe",
+      "neu": [
+        "🧡 Neues Aussehen in MG-Orange: Hauptknöpfe, Menü, Reiter und Handy-Ansicht passend zum neuen Auftritt von MG Commerce",
+        "Neues Programm-Symbol: Haus mit Farbrolle – auf Desktop, im Startmenü, im Browser-Tab und auf dem Handy gut erkennbar",
+        "MG-Commerce-Logo unten in der Seitenleiste",
+        "Status-Farben bleiben wie gewohnt: grün = eingestempelt, rot = überfällig"
+      ]
+    },
     {
       "version": "1.8.2",
       "datum": "27.11.2026",
