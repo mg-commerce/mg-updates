@@ -1,8 +1,18 @@
 {
-  "version": "1.9.0",
-  "datum": "27.11.2026",
-  "download": "https://raw.githubusercontent.com/mg-commerce/mg-updates/main/setups/MG_Betriebsmanager_Setup_v1.9.0.exe",
+  "version": "1.9.1",
+  "datum": "28.11.2026",
+  "download": "https://raw.githubusercontent.com/mg-commerce/mg-updates/main/setups/MG_Betriebsmanager_Setup_v1.9.1.exe",
   "verlauf": [
+    {
+      "version": "1.9.1",
+      "datum": "28.11.2026",
+      "download": "https://raw.githubusercontent.com/mg-commerce/mg-updates/main/setups/MG_Betriebsmanager_Setup_v1.9.1.exe",
+      "neu": [
+        "⚡ Deutlich schneller bei vielen Daten: Seiten wie Anwesenheit, Mitarbeiter & Zeiten und die Übersicht bleiben auch nach Jahren flott",
+        "Ist-Stunden je Projekt werden jetzt genau zugeordnet (vorher zählte z. B. PRJ-1 auch PRJ-10 mit)",
+        "Häkchen und Auswahlfelder in MG-Orange, Anleitungen im neuen Design"
+      ]
+    },
     {
       "version": "1.9.0",
       "datum": "27.11.2026",
