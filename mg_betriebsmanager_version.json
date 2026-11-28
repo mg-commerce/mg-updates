@@ -1,8 +1,21 @@
 {
-  "version": "1.9.3",
+  "version": "1.9.4",
   "datum": "28.11.2026",
-  "download": "https://raw.githubusercontent.com/mg-commerce/mg-updates/main/setups/MG_Betriebsmanager_Setup_v1.9.3.exe",
+  "download": "https://raw.githubusercontent.com/mg-commerce/mg-updates/main/setups/MG_Betriebsmanager_Setup_v1.9.4.exe",
   "verlauf": [
+    {
+      "version": "1.9.4",
+      "datum": "28.11.2026",
+      "download": "https://raw.githubusercontent.com/mg-commerce/mg-updates/main/setups/MG_Betriebsmanager_Setup_v1.9.4.exe",
+      "neu": [
+        "🏛️ Neu auf der Übersicht: „Was bleibt übrig?“ – Gewinn bisher und Rücklage für die Steuern (Schätzung, passend zu Kleinunternehmer, Einzelunternehmen oder GmbH)",
+        "🌍 Neu: Auslandsrechnungen (Google, Meta, Microsoft …) und Subunternehmer nach § 13b – mit ELSTER-Kennzahlen und Erinnerung an die Voranmeldung",
+        "📉 AfA rechnet jetzt selbst: bis 800 € sofort (GWG), Sammelposten, Computer 1 Jahr, sonst monatsgenau mit Abschreibungsplan",
+        "🧾 Rechnungsnummern werden nie doppelt vergeben – auch wenn PC und Handy gleichzeitig speichern",
+        "📱 Setup gibt den Handy-Zugang im eigenen WLAN in der Windows-Firewall frei (nur privates Netzwerk)",
+        "📄 AV-Vertrag Fernwartung aktualisiert (TeamViewer, Microsoft Defender, Windows-Updates)"
+      ]
+    },
     {
       "version": "1.9.3",
       "datum": "28.11.2026",
