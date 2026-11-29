@@ -1,8 +1,22 @@
 {
-  "version": "1.9.4",
-  "datum": "28.11.2026",
-  "download": "https://raw.githubusercontent.com/mg-commerce/mg-updates/main/setups/MG_Betriebsmanager_Setup_v1.9.4.exe",
+  "version": "1.9.5",
+  "datum": "29.11.2026",
+  "download": "https://raw.githubusercontent.com/mg-commerce/mg-updates/main/setups/MG_Betriebsmanager_Setup_v1.9.5.exe",
   "verlauf": [
+    {
+      "version": "1.9.5",
+      "datum": "29.11.2026",
+      "download": "https://raw.githubusercontent.com/mg-commerce/mg-updates/main/setups/MG_Betriebsmanager_Setup_v1.9.5.exe",
+      "neu": [
+        "🔒 Neu: Monatsabschluss – Monat festschreiben, Steuerjahr sperren und Steuerberater-Paket (DATEV + alle Belege) mit einem Klick",
+        "📄 Neu: Lieferanten-Rechnung (PDF) einlesen – Positionen werden erkannt, ins Lager gebucht und als Ausgabe erfasst",
+        "📥 Neu: Kunden und Artikel aus Excel oder CSV übernehmen (Umstieg aus anderen Programmen)",
+        "🌍 § 13b: Auslandsrechnungen werden jetzt direkt aus der PDF erkannt",
+        "🏠 Übersicht: „Heute auf den Baustellen“ bleibt übersichtlich, Hinweis bei doppelt gebuchten Löhnen",
+        "🎓 Die Vorführung heißt jetzt „Übungsmodus“",
+        "📄 Lizenzbedingungen aktualisiert (Weiterverkauf erlaubt, Open-Source-Lizenzen liegen bei)"
+      ]
+    },
     {
       "version": "1.9.4",
       "datum": "28.11.2026",
