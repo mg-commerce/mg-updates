@@ -1,8 +1,23 @@
 {
-  "version": "1.9.5",
-  "datum": "29.11.2026",
-  "download": "https://raw.githubusercontent.com/mg-commerce/mg-updates/main/setups/MG_Betriebsmanager_Setup_v1.9.5.exe",
+  "version": "1.9.6",
+  "datum": "30.11.2026",
+  "download": "https://raw.githubusercontent.com/mg-commerce/mg-updates/main/setups/MG_Betriebsmanager_Setup_v1.9.6.exe",
   "verlauf": [
+    {
+      "version": "1.9.6",
+      "datum": "30.11.2026",
+      "download": "https://raw.githubusercontent.com/mg-commerce/mg-updates/main/setups/MG_Betriebsmanager_Setup_v1.9.6.exe",
+      "neu": [
+        "⚡ Schnellerer Start: Datensicherung und Update-Prüfung laufen im Hintergrund",
+        "📄 Lieferanten-Rechnung einlesen erkennt jetzt auch PDFs, in denen jede Spalte einzeln gespeichert ist (viele Großhändler)",
+        "🖥️ Neu: Zweiter PC im Büro – im Browser mit Name und PIN, ohne Installation und ohne Zusatzlizenz (Anleitung unter Handy-Zugang)",
+        "🎓 Übungsmodus leichter zu finden: Desktop-Symbol, Start am Ende der Installation und Knopf in der Testphase",
+        "🎓 Übungsmodus ohne Kauflizenz: PDFs mit Stempel „ÜBUNGSMODUS“, Firmendaten fest – mit Lizenz alles frei",
+        "🧹 Beispielbetrieb mit Ausgaben, Datensicherung und erledigten Terminen – wirkt wie ein echter Betrieb",
+        "📱 Setup gibt Python in der Windows-Firewall frei – keine Windows-Nachfrage mehr beim ersten Start",
+        "✉️ Keine E-Mail-Abfrage von Streamlit mehr beim allerersten Start"
+      ]
+    },
     {
       "version": "1.9.5",
       "datum": "29.11.2026",
