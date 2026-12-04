@@ -1,8 +1,20 @@
 {
-  "version": "1.9.6",
-  "datum": "30.11.2026",
-  "download": "https://raw.githubusercontent.com/mg-commerce/mg-updates/main/setups/MG_Betriebsmanager_Setup_v1.9.6.exe",
+  "version": "1.9.8",
+  "datum": "04.12.2026",
+  "download": "https://raw.githubusercontent.com/mg-commerce/mg-updates/main/setups/MG_Betriebsmanager_Setup_v1.9.8.exe",
   "verlauf": [
+    {
+      "version": "1.9.8",
+      "datum": "04.12.2026",
+      "download": "https://raw.githubusercontent.com/mg-commerce/mg-updates/main/setups/MG_Betriebsmanager_Setup_v1.9.8.exe",
+      "neu": [
+        "💶 Zahlung mit Skonto oder Sicherheitseinbehalt erfassen – Rechnung gilt als bezahlt, der Einbehalt wird gemerkt",
+        "🔒 Offene Sicherheitseinbehalte im Blick, Erinnerung „zurückfordern“ zum Fristende",
+        "🛡️ Gewährleistungsfristen je Baustelle ab Abnahme (BGB 5 / VOB 4 Jahre) mit Erinnerung zur Begehung",
+        "🔢 Beträge in Tabellen mit Komma und €-Zeichen (z. B. 1.234,50 €) statt mit Punkt",
+        "🎓 Übungsmodus: nach dem Freischalten sofort ohne Stempel und mit bearbeitbaren Firmendaten – ohne Neustart"
+      ]
+    },
     {
       "version": "1.9.6",
       "datum": "30.11.2026",
