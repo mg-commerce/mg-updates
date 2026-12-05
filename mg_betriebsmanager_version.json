@@ -1,8 +1,18 @@
 {
-  "version": "1.9.8",
-  "datum": "04.12.2026",
-  "download": "https://raw.githubusercontent.com/mg-commerce/mg-updates/main/setups/MG_Betriebsmanager_Setup_v1.9.8.exe",
+  "version": "1.9.9",
+  "datum": "05.12.2026",
+  "download": "https://raw.githubusercontent.com/mg-commerce/mg-updates/main/setups/MG_Betriebsmanager_Setup_v1.9.9.exe",
   "verlauf": [
+    {
+      "version": "1.9.9",
+      "datum": "05.12.2026",
+      "download": "https://raw.githubusercontent.com/mg-commerce/mg-updates/main/setups/MG_Betriebsmanager_Setup_v1.9.9.exe",
+      "neu": [
+        "🚀 „Startklar“-Liste auf der Startseite: zeigt, was bei der Einrichtung noch fehlt, hakt sich selbst ab und springt per Knopf an die richtige Stelle",
+        "📅 Kunden-Wiedervorlage: „In 8 Jahren wegen der Fassade melden“ – erscheint rechtzeitig unter Zu erledigen, mit fertiger E-Mail bzw. WhatsApp-Nachricht",
+        "📜 Sicherheitseinbehalt durch Bürgschaft ablösen – mit einem Klick"
+      ]
+    },
     {
       "version": "1.9.8",
       "datum": "04.12.2026",
